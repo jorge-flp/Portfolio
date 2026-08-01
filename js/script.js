@@ -1,3 +1,5 @@
+import { SpeedInsights } from "@vercel/speed-insights/next"
+
 const formulario = document.getElementById("formulario");
 
 formulario.addEventListener("submit", function (e) {
